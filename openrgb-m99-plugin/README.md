@@ -7,9 +7,13 @@ This Windows x64 package supports the MSI M99 with USB ID `04D9:A09F`, an HT68FB
 1. Extract the ZIP and close OpenRGB, Octane and any older M99 lighting program. Run `M99-Aux-Flasher.exe` and choose **Install 11-group firmware**. The same utility can identify the firmware or restore stock. The mouse disconnects briefly during checks and updates.
 2. Copy `M99DirectPWM.dll` into `%APPDATA%\OpenRGB\plugins` and open OpenRGB with the mouse plugged in. OpenRGB also accepts the DLL through **Settings → Plugins → Install Plugin**.
 3. In **Devices**, select **MSI M99 Direct PWM**. Choose **Direct** and use the zone and LED controls. The plugin sends colors directly over USB and works with OpenRGB effects.
-4. Open `M99-Octane.exe` to change DPI stages and polling rate.
+4. Open the **M99 Octane** tab to select an active DPI stage, apply a DPI table or polling rate, and load or save Octane JSON drafts. Use **Refresh** to read the current setting or reconnect the mouse. The standalone `M99-Octane.exe` is also included.
+
+Set **RGB streaming → Maximum FPS** on the Octane tab. The limit is saved locally, applies only to the M99, and accepts 1–120 FPS with a default of 60. OpenRGB can submit frames faster than the limit. The plugin keeps the latest pending frame.
 
 The plugin exposes nine **Body** groups and two independently controlled **Logo / wheel** zones. The A/B labels describe USB channel order. Their physical logo/wheel assignments still need visual confirmation. Cycling DPI displays the stock stage color for about three seconds, then restores the requested auxiliary colors. Color updates received during that time are applied when the indicator ends.
+
+If the mouse is already running Direct PWM V3, replace the DLL and restart OpenRGB to upgrade the plugin. The current firmware works with this release.
 
 ## Build from source
 
