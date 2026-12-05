@@ -1,0 +1,16 @@
+/analysis/
+/release/
+/OpenRGB Windows 64-bit/
+__pycache__/
+*.pyc
+*.obj
+*.lib
+*.exp
+*.moc
+*.dll
+*.spec
+/dist/
+/build/
+*.log
+m99-session.json
+m99-backup.json
